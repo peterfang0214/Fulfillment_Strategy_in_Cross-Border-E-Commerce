@@ -4,7 +4,7 @@ A system dynamics model comparing cross-border e-commerce fulfillment strategies
 
 ## View
 
-Open `CBEC\_SD\_Section4\_Viewer.ipynb` to see the results and figures.
+Open `Fulfillment_Strategy_in_Cross-Border-E-Commerce.ipynb` to see the results and figures.
 
 ## Run
 
